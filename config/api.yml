@@ -4269,6 +4269,7 @@
     :categories:
     - product
     - prototype
+    - smtp
     :collection_actions:
       :get:
       - :name: read
